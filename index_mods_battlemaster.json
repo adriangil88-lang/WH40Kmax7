@@ -232,5 +232,17 @@
 "bytes": 131058,
 "fmt": "webp",
 "tipo": "FaceURL"
+},
+"41014": {
+"url": "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-04-bigrect-smooth.unity3d",
+"bytes": 89832,
+"fmt": "unity3d",
+"tipo": "AssetbundleURL"
+},
+"41022": {
+"url": "https://chry.me/tts/misc/new_blackhole_test.unity3d",
+"bytes": 520943,
+"fmt": "unity3d",
+"tipo": "AssetbundleURL"
 }
 }
